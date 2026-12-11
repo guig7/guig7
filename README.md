@@ -1,90 +1,55 @@
-<h1 align="left">Olá 👋, eu sou o Guilherme</h1>
+<h1 align="left">Olá, eu sou o Guilherme 👋</h1>
 
-<h3 align="left">Futuro AI Engineer · Dados + IA aplicada · Brasil 🇧🇷</h3>
+<h3 align="left">Técnico em Ciência de Dados · Graduando em Sistemas de Informação (UFG)</h3>
 
 <div align="left">
   <a href="https://www.linkedin.com/in/guilherme-soares-analista/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="44" height="36" alt="LinkedIn" />
   </a>
   <a href="mailto:guisoaresg7@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="44" height="36" alt="E-mail" />
   </a>
 </div>
 
 <p align="left">
-Sou estudante do 3º ano do Ensino Médio, com formação técnica de 1.000h em Ciência de Dados (EFG/CETT-UFG). Meu objetivo é me tornar <b>AI Engineer</b>: construir soluções de IA que resolvam problemas reais de negócio, apoiadas em uma base sólida de engenharia de dados. Estou me preparando para ingressar na graduação em Computação na UFG.
+Tenho formação técnica em Ciência de Dados (1.000h) pela EFG/CETT-UFG e inicio minha graduação em <b>Sistemas de Informação na UFG</b> em 2027. Tenho interesse na área de <b>Dados e Inteligência Artificial aplicada</b>, com foco em análise exploratória, automação e construção de soluções práticas a partir de dados reais.
 </p>
 
-<h2 align="left">Foco atual</h2>
+<h2 align="left">Projetos</h2>
+
 <p align="left">
-
-
-🧠 Machine Learning aplicado: sistemas de recomendação<br>
-🤖 LLMs: execução local de modelos open-weight (LM Studio) e exploração de integração via API<br>
-🎯 Buscando estágio/júnior em Dados e IA aplicada
+🚗 <a href="https://github.com/guig7/analise-acidentes-transito"><b>Análise de Acidentes de Trânsito no Brasil</b></a> — análise exploratória e visualização geoespacial (mapas de calor) para identificar padrões críticos em rodovias federais. <br>
+<i>Tecnologias: Python, Pandas, Matplotlib, Seaborn e Folium.</i>
 </p>
 
-<h2 align="left">Projetos em destaque</h2>
 <p align="left">
-🚗 <a href="https://github.com/guig7/analise-acidentes-transito">Análise de Acidentes de Trânsito no Brasil</a> — exploração e visualização de dados com mapas de calor interativos (Folium) para identificar padrões geográficos e possíveis áreas críticas para políticas de prevenção. Stack: Python, Pandas, Matplotlib/Seaborn, Folium, Jupyter Notebook.
-</p>
-<p align="left">
-📊 <a href="https://github.com/guig7/Dashboard_acidentes">Dashboard de Acidentes</a> — dashboard de visualização de dados sobre acidentes. Stack: JavaScript.
-</p>
-<p align="left">
-🌦️ <a href="https://github.com/guig7/analise_clima">Análise de Clima</a> — análise de dados climáticos. Stack: Python.
-</p>
-<p align="left">
-🚧 <b>Em breve:</b> Site de recomendação de escalação do cartola.
+📊 <a href="https://github.com/guig7/Dashboard_acidentes"><b>Dashboard de Acidentes</b></a> — painel interativo para visualização de indicadores e métricas de acidentes rodoviários. <br>
+<i>Tecnologias: Python, Flask, JavaScript e Chart.js.</i>
 </p>
 
-<h2 align="left">Tecnologias</h2>
-<p align="left"><b>Linguagens e análise</b></p>
+<p align="left">
+🌦️ <a href="https://github.com/guig7/analise_clima"><b>Análise de Clima</b></a> — tratamento e análise descritiva de séries históricas de dados climáticos. <br>
+<i>Tecnologias: Python e Pandas.</i>
+</p>
+
+<h2 align="left">Tecnologias principais</h2>
+
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="sql" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" title="Python" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="36" alt="Pandas" title="Pandas" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" alt="SQL" title="SQL" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="36" alt="Jupyter" title="Jupyter" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" title="Git" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36" alt="GitHub" title="GitHub" />
 </div>
 
-<p align="left"><b>Big Data e infraestrutura</b></p>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="40" alt="spark" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hadoop/hadoop-original.svg" height="40" alt="hadoop" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github" />
-</div>
+<h2 align="left">Contato</h2>
 
-<p align="left"><b>Web (projetos freelance)</b></p>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react" />
-</div>
-
-<h2 align="left">Roadmap</h2>
 <p align="left">
-📐 Base de matemática e estatística (probabilidade, álgebra linear)<br>
-🤖 Machine Learning clássico com scikit-learn<br>
-💬 IA generativa: RAG (Retrieval-Augmented Generation), embeddings e avaliação de modelos (evals)<br>
-🚀 Fundamentos de MLOps: versionamento, deploy e monitoramento de modelos
+Aberto a oportunidades de estágio e projetos na área de Dados. Você pode me encontrar pelo <a href="https://www.linkedin.com/in/guilherme-soares-analista/">LinkedIn</a> ou enviar um <a href="mailto:guisoaresg7@gmail.com">e-mail</a>.
 </p>
-
-<h2 align="left">Vamos conversar?</h2>
-<p align="left">
-Aberto a estágio, projetos e trocas sobre dados e IA. Fale comigo pelo LinkedIn ou por e-mail (ícones acima).
-</p>
-
-<!-- AJUSTAR: descrição de analise_clima e Dashboard_acidentes conforme o conteúdo real. Quando publicar os projetos "Em breve", troque a linha 🚧 por links reais. -->
