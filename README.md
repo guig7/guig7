@@ -27,10 +27,7 @@ Tenho formação técnica em Ciência de Dados (1.000h) pela EFG/CETT-UFG e inic
 <i>Tecnologias: Python, Flask, JavaScript e Chart.js.</i>
 </p>
 
-<p align="left">
-🌦️ <a href="https://github.com/guig7/analise_clima"><b>Análise de Clima</b></a> — tratamento e análise descritiva de séries históricas de dados climáticos. <br>
-<i>Tecnologias: Python e Pandas.</i>
-</p>
+
 
 <h2 align="left">Tecnologias principais</h2>
 
